@@ -52,4 +52,8 @@ public class CellPhone {
         this.owner = owner;
     }
 
+    public void dial(String number){
+        System.out.println("\n" + owner + "'s phone is calling " + number);
+    }
+
 }
